@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing Plans</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .pricing-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            flex: 1;
+            border-radius: 10px;
+            min-height: 220px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+
+        .box h2 {
+            color: #333;
+        }
+
+        .box h3 {
+            color: blue;
+            font-size: 25px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .pricing-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Choose Your Plan</h1>
+
+    <main class="pricing-container">
+
+        <div class="box">
+            <h2>Basic</h2>
+            <h3>₹199</h3>
+            <p>Basic Features</p>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="box">
+            <h2>Standard</h2>
+            <h3>₹499</h3>
+            <p>More Features</p>
+            <button>Choose Plan</button>
+        </div>
+
+        <div class="box">
+            <h2>Premium</h2>
+            <h3>₹999</h3>
+            <p>All Features</p>
+            <button>Choose Plan</button>
+        </div>
+
+    </main>
+
+</body>
+</html>
